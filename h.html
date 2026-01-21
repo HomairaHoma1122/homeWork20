@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let addad = 123456789;
+        let adad = addad.toString();
+        let total =0;
+        let h = 0;
+         while(h < adad.length) {
+            total += 1;
+            h++;
+         }
+         console.log(total);
+
+         //
+
+         //let ad = 765432;
+         //let da = 234567;
+        // let ad1 = ad.toString();
+         //let ad2 = da.toString();
+         //if(ad1.length===ad2.length){
+        
+        // }
+         //else {
+         //   console.log("Is not plandroom");
+        // }
+        let ad =65;
+        let isPrime = true;
+        if(ad<=1){
+            isPrime = false;
+        }
+        else{
+            let j =0;
+            while(j <Math.sqrt(ad)){
+                if(ad % j ===0){
+                    isPrime = false;
+                    break;
+                }
+                j++;
+            }
+        }
+        if(isPrime){
+            console.log("prime")
+        }
+        else{
+            console.log("not prime");
+        }
+    </script>
+</body>
+</html>
